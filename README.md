@@ -19,3 +19,15 @@ xattr -dr com.apple.quarantine "/Applications/Andrew Dictate.app"
 ```
 
 Updates: `brew upgrade --cask suriyavasan/tap/andrew-dictate`.
+
+## UsageInfo
+
+Native macOS Liquid Glass menu bar monitor, desktop widget & 90-day local usage analytics for AI coding plans ([suriyavasan/usageinfo](https://github.com/suriyavasan/usageinfo)).
+
+```bash
+brew install --cask suriyavasan/tap/usageinfo
+# Quarantine is cleared automatically via postflight; if needed manually:
+xattr -dr com.apple.quarantine "/Applications/UsageInfo.app"
+```
+
+Updates: `brew upgrade --cask suriyavasan/tap/usageinfo`.
